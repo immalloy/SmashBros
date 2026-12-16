@@ -1,0 +1,51 @@
+{
+    "version":  "2.2.8",
+    "songName":  "Smash Girl Song 2",
+    "artist":  "Idk",
+    "charter":  "Rbz_Fzo",
+    "offsets":  {
+
+                },
+    "playData":  {
+                     "difficulties":  [
+                                          "easy",
+                                          "normal",
+                                          "hard"
+                                      ],
+                     "characters":  {
+                                        "player":  "bf",
+                                        "girlfriend":  "gf",
+                                        "opponent":  "dad",
+                                        "opponentVocals":  [
+                                                               "dad"
+                                                           ],
+                                        "playerVocals":  [
+                                                             "bf"
+                                                         ]
+                                    },
+                     "stage":  "mainStage",
+                     "noteStyle":  "funkin",
+                     "ratings":  {
+                                     "easy":  0,
+                                     "normal":  0,
+                                     "hard":  0
+                                 },
+                     "album":  "volume1",
+                     "stickerPack":  "default",
+                     "previewEnd":  0.000953142978645982
+                 },
+    "generatedBy":  "Friday Night Funkin\u0027 - v0.8.7",
+    "timeChanges":  [
+                        {
+                            "t":  0,
+                            "b":  0,
+                            "bpm":  134,
+                            "bt":  [
+                                       4,
+                                       4,
+                                       4,
+                                       4
+                                   ]
+                        }
+                    ]
+}
